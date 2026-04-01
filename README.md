@@ -69,20 +69,28 @@ npm run db:push            # push schema changes via Drizzle Kit
 src/
 ├── app/
 │   ├── api/
-│   │   ├── chat/          # POST — streaming AI response
-│   │   ├── chats/         # POST — create chat, GET — get messages
-│   │   └── history/       # GET — paginated chat list
+│   │   ├── chat/
+│   │   ├── chats/
+│   │   └── history/
 │   └── chat/
 │       ├── page.tsx
-│       └── components/    # ChatHeader, MessageList, ChatInput, HistorySidebar
-├── hooks/
-│   ├── useStreamingChat.ts
-│   └── useHistory.ts
+│       └── components/
 ├── lib/
-│   ├── db.ts              # Drizzle client
-│   ├── schema.ts          # Drizzle table definitions
-│   ├── queries.ts         # DB query functions
-│   └── utils.ts           # cn() utility
+│   ├── db.ts
+│   ├── schema.ts
+│   ├── queries.ts
+│   └── utils.ts
+├── features/
+│   ├── chat/
+│       ├── components/
+│           ├── ChatHeader.tsx
+│           ├── MessageList.tsx
+│           ├── ChatInput.tsx
+│           └── HistorySidebar.tsx
+│       └── index.ts
+|       ├── hooks/
+│           ├── useStreamingChat.ts
+│           └── useHistory.ts
 └── types/
     └── chat.ts
 ```
